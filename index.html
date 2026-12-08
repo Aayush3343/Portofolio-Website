@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Aayush Sharma — Frontend & Full-Stack Web Developer showcasing education, technical skills, projects, and contact information."
+  />
+  <title>Aayush Sharma | Personal Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Aayush Sharma Home">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">Aayush<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Technical Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About Me</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Technical Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Entry-Level Roles
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-text">Aayush Sharma</span>.<br />
+            I build thoughtful, responsive web experiences.
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer Science undergraduate &amp; aspiring software engineer focused on crafting fast, accessible interfaces with
+            <span class="mono-inline" id="typed-role">HTML, CSS &amp; JavaScript</span>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View My Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/Aayush3343" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/aayush-sharma-b93688423/" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              LinkedIn
+            </a>
+            <button type="button" class="social-pill copy-email-btn" data-email="aayush.sharma3343@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span class="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Visual Developer Profile Card -->
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">portfolio.config.js</span>
+            </div>
+            <div class="profile-avatar-row">
+              <div class="avatar-badge" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <rect width="80" height="80" rx="20" fill="url(#avatarGrad)" />
+                  <circle cx="40" cy="31" r="13" fill="#ffffff" fill-opacity="0.92" />
+                  <path d="M18 65c2.5-11 11.5-17 22-17s19.5 6 22 17" fill="#ffffff" fill-opacity="0.92" />
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#2563EB" />
+                      <stop offset="1" stop-color="#0EA5E9" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <div>
+                <p class="profile-name">Aayush Sharma</p>
+                <p class="profile-location">B.Tech CSE • India</p>
+              </div>
+            </div>
+            <pre class="code-snippet"><code><span class="tok-kw">const</span> developer = {
+  name: <span class="tok-str">"Aayush Sharma"</span>,
+  focus: <span class="tok-str">"Web Engineering"</span>,
+  stack: [<span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>, <span class="tok-str">"JS"</span>],
+  available: <span class="tok-bool">true</span>
+};</code></pre>
+            <div class="profile-metrics">
+              <div class="metric-item">
+                <span class="metric-value">2</span>
+                <span class="metric-label">Featured Projects</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">3+</span>
+                <span class="metric-label">Core Techs</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">100%</span>
+                <span class="metric-label">Responsive UI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Bridging clean visual design with reliable engineering principles.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story card reveal">
+            <h3>Turning ideas into usable products</h3>
+            <p>
+              I am a Computer Science student passionate about building responsive, accessible, and user-centered web applications.
+              My journey started with curiosity about how websites work under the hood, which quickly evolved into building
+              structured semantic interfaces, modular JavaScript logic, and problem-solving projects.
+            </p>
+            <p>
+              When I am not writing code or refining UI layouts, I enjoy practicing data structures and algorithms,
+              exploring modern web standards, and documenting what I learn so others can benefit from my projects.
+            </p>
+            <div class="about-actions">
+              <a href="#contact" class="btn btn-primary">Let’s Connect</a>
+              <a href="#education" class="btn btn-ghost">See My Education</a>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal">
+            <article class="highlight-card card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 17v4"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Responsive Architecture</h4>
+                <p>Fluid CSS Grid and Flexbox layouts crafted to adapt seamlessly across phones, tablets, and desktops.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Clean Vanilla JavaScript</h4>
+                <p>Interactive DOM behavior, client-side validation, and state persistence without unnecessary bloat.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 8v4l3 3"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Continuous Learner</h4>
+                <p>Actively sharpening CS fundamentals, Git workflows, and full-stack development skills every week.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            Academic foundations and coursework supporting my software development journey.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <span class="timeline-badge">2023 – 2027 (Expected)</span>
+                <span class="timeline-score">CGPA: 8.7 / 10</span>
+              </div>
+              <h3>Bachelor of Technology in Computer Science &amp; Engineering</h3>
+              <p class="timeline-org">University Institute of Engineering &amp; Technology</p>
+              <p class="timeline-desc">
+                Focused on Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems,
+                Computer Networks, and Web Technologies. Active member of the campus coding club.
+              </p>
+              <ul class="tag-list" aria-label="Relevant coursework">
+                <li class="tag">DSA</li>
+                <li class="tag">Web Development</li>
+                <li class="tag">DBMS</li>
+                <li class="tag">Operating Systems</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <span class="timeline-badge">2021 – 2023</span>
+                <span class="timeline-score">Percentage: 92.4%</span>
+              </div>
+              <h3>Senior Secondary Education (Class XII — PCM + CS)</h3>
+              <p class="timeline-org">Central Board of Secondary Education (CBSE)</p>
+              <p class="timeline-desc">
+                Completed higher secondary studies in Physics, Chemistry, Mathematics, and Computer Science,
+                building strong analytical and programming fundamentals in Python and SQL.
+              </p>
+              <ul class="tag-list" aria-label="Subjects">
+                <li class="tag">Mathematics</li>
+                <li class="tag">Computer Science</li>
+                <li class="tag">Python &amp; SQL</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <span class="timeline-badge">2020 – 2021</span>
+                <span class="timeline-score">Percentage: 94.0%</span>
+              </div>
+              <h3>Secondary Education (Class X)</h3>
+              <p class="timeline-org">Central Board of Secondary Education (CBSE)</p>
+              <p class="timeline-desc">
+                Graduated with distinction across Science, Mathematics, and Information Technology, participating in
+                school-level science and web design exhibitions.
+              </p>
+              <ul class="tag-list" aria-label="Achievements">
+                <li class="tag">Academic Excellence</li>
+                <li class="tag">IT Foundations</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Technical Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Filter by domain to explore the languages, frameworks, and tools I work with.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-skill-filter="all">
+            All Skills
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="frontend">
+            Frontend
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="backend">
+            Backend &amp; Data
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="tools">
+            Tools &amp; CS Core
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-name">HTML5 &amp; Semantic Markup</span>
+              <span class="skill-level">95%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency 95%">
+              <div class="skill-fill" style="--skill-width: 95%"></div>
+            </div>
+            <p class="skill-note">Accessible structure, forms, SEO metadata, and clean document outlines.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-name">CSS3, Flexbox &amp; Grid</span>
+              <span class="skill-level">90%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency 90%">
+              <div class="skill-fill" style="--skill-width: 90%"></div>
+            </div>
+            <p class="skill-note">Responsive layouts, custom properties, animations, and dark/light theming.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-name">JavaScript (ES6+)</span>
+              <span class="skill-level">85%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 85%">
+              <div class="skill-fill" style="--skill-width: 85%"></div>
+            </div>
+            <p class="skill-note">DOM manipulation, Fetch API, async/await, event delegation, and localStorage.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-name">Responsive UI &amp; Accessibility</span>
+              <span class="skill-level">88%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Responsive UI proficiency 88%">
+              <div class="skill-fill" style="--skill-width: 88%"></div>
+            </div>
+            <p class="skill-note">Mobile-first breakpoints, ARIA attributes, keyboard navigation, and contrast.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-skill-category="backend">
+            <div class="skill-head">
+              <span class="skill-name">Python</span>
+              <span class="skill-level">82%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency 82%">
+              <div class="skill-fill" style="--skill-width: 82%"></div>
+            </div>
+            <p class="skill-note">Scripting, problem solving, object-oriented design, and backend basics.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-skill-category="backend">
+            <div class="skill-head">
+              <span class="skill-name">SQL &amp; Relational Databases</span>
+              <span class="skill-level">78%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="SQL proficiency 78%">
+              <div class="skill-fill" style="--skill-width: 78%"></div>
+            </div>
+            <p class="skill-note">Schema design, joins, aggregations, and query optimization.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-skill-category="tools">
+            <div class="skill-head">
+              <span class="skill-name">Git &amp; GitHub</span>
+              <span class="skill-level">85%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Git and GitHub proficiency 85%">
+              <div class="skill-fill" style="--skill-width: 85%"></div>
+            </div>
+            <p class="skill-note">Branching, pull requests, commit hygiene, and GitHub Pages deployment.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-skill-category="tools">
+            <div class="skill-head">
+              <span class="skill-name">Data Structures &amp; Algorithms</span>
+              <span class="skill-level">80%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="DSA proficiency 80%">
+              <div class="skill-fill" style="--skill-width: 80%"></div>
+            </div>
+            <p class="skill-note">Arrays, trees, graphs, recursion, and time/space complexity analysis.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / Selected Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Hands-on builds demonstrating responsive design, clean architecture, and interactive JavaScript.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by type">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-project-filter="all">
+            All Projects
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="webapp">
+            Web Apps
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="javascript">
+            JavaScript
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="ui">
+            UI / Responsive
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card reveal" data-project-category="ui webapp">
+            <div class="project-preview preview-teal" aria-hidden="true">
+              <div class="preview-window">
+                <div class="preview-bar"><span></span><span></span><span></span></div>
+                <div class="preview-mock-grid">
+                  <div class="mock-block tall"></div>
+                  <div class="mock-col">
+                    <div class="mock-block"></div>
+                    <div class="mock-block"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">UI / Responsive</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>Starbucks Website Clone</h3>
+              <p>
+                A responsive front-end clone of the Starbucks landing page recreating its hero banners,
+                featured seasonal drinks showcase, navigation bar, and clean mobile-friendly layout.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">Flexbox &amp; Grid</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm view-project-btn"
+                  data-project-id="starbucks-clone"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://github.com/Aayush3343"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm"
+                >
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal" data-project-category="webapp javascript ui">
+            <div class="project-preview preview-blue" aria-hidden="true">
+              <div class="preview-window">
+                <div class="preview-bar"><span></span><span></span><span></span></div>
+                <div class="preview-cards">
+                  <div class="mock-pill"></div>
+                  <div class="mock-pill wide"></div>
+                  <div class="mock-pill"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Web App &amp; JavaScript</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                My responsive personal portfolio built from scratch featuring dark/light mode,
+                mobile navigation, interactive skill and project filters, modal previews, and form validation.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">JavaScript ES6</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm view-project-btn"
+                  data-project-id="personal-portfolio"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://github.com/Aayush3343/personal-portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm"
+                >
+                  GitHub Repo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 / Get In Touch</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Have an opportunity, collaboration idea, or feedback? Send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Let’s build something together</h3>
+            <p>
+              I am always glad to connect with fellow students, mentors, and engineering teams.
+              Use the form or reach out directly via email, GitHub, or LinkedIn.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:aayush.sharma3343@gmail.com">aayush.sharma3343@gmail.com</a>
+                  <button type="button" class="inline-copy-btn copy-email-btn" data-email="aayush.sharma3343@gmail.com">
+                    <span class="copy-email-label">Copy</span>
+                  </button>
+                </div>
+              </li>
+              <li>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Aayush3343" target="_blank" rel="noopener noreferrer">
+                  github.com/Aayush3343
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/aayush-sharma-b93688423/" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/aayush-sharma-b93688423
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <span>India (Available for Remote &amp; On-site)</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Internship inquiry, project collaboration..."
+                required
+              />
+              <span class="field-error" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here (at least 10 characters)..."
+                required
+              ></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Aayush Sharma. Built from scratch with HTML, CSS &amp; JavaScript.
+      </p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <div>
+          <span class="project-type" id="modal-category">Web App</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-description"></p>
+        <h4>Key Highlights</h4>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <h4>Technologies Used</h4>
+        <ul class="tag-list" id="modal-tags"></ul>
+      </div>
+      <div class="modal-footer">
+        <a id="modal-repo-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Open GitHub Repository
+        </a>
+        <button type="button" class="btn btn-secondary" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
